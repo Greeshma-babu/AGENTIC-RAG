@@ -268,12 +268,8 @@ AI-Smart-Hospital-Agentic-RAG
 │
 ├── README.md
 ├── Agentic_RAG.py
-├── AI_Smart_Hospital_Agentic_RAG_Project_Report.pdf
-│
-├── Vector_DB
-│
+├── Vector_DB - hospital_faiss_index
 ├── requirements.txt
-│
-└── Documents
+└── Documents - AI_Smart_Hospital_Agentic_RAG_Project_Report.pdf
 ```
 
